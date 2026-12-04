@@ -4,7 +4,7 @@
 
 I’ve been building web projects since 2025. I enjoy working on the details that make an interface easier to use, from guiding someone through a form to keeping their progress when they return.
 
-I’m pursuing a master’s in Information Technologies at Sakarya University, where I get to work on the logic behind the interface as well. A JSP project gave me hands-on practice with how form input moves from the browser to the server. In a Java project, I used a doubly linked list to update a courier’s route as stops were added or canceled.
+I’m pursuing a master’s in Information Technologies at Sakarya University to build a formal foundation in computer science. My graduate studies have sharpened how I choose data structures, reason about algorithm performance, and organize application logic through object-oriented design in Java. Studying web architecture, data mining, and the Internet of Things has also broadened how I think about data as it moves between applications, servers, and devices.
 
 ## Frontend work
 
