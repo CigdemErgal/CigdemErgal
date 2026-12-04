@@ -2,22 +2,20 @@
 
 **Frontend Developer | React · Next.js · TypeScript**
 
-I’ve been building web projects since 2025. I focus on responsive interfaces, reusable React components, and REST API integration. I care about the details that make an interface easier to use, from form feedback to how a page behaves on mobile.
+I’ve been building web projects since 2025.
 
-I’m pursuing a master’s degree in Information Technologies at Sakarya University. My coursework includes advanced web programming, data structures and algorithms, data mining, and the Internet of Things.
+## Frontend work
 
-## What I work with
+- Built reusable form controls, dialogs, and toast notifications with React, TypeScript, Tailwind CSS, and shadcn/ui.
+- Developed responsive navigation, breadcrumbs, and page layouts with the Next.js App Router. Implemented loading, empty, and error states.
+- Integrated REST APIs into dynamic pages and checkout flows. Used TypeScript and Zod to validate response data.
+- Managed session state with React Context, persisted data in IndexedDB, and used the Web Locks API to coordinate operations across tabs.
+- Wrote automated tests for access rules, session state, and data synchronization with the Node.js test runner and fake-indexeddb. Resolved issues reported during QA.
 
-- **Frontend:** React, Next.js App Router, TypeScript, JavaScript, HTML5, CSS3
-- **UI and state:** Tailwind CSS, shadcn/ui, React Context, Redux Toolkit
-- **Integration and testing:** REST APIs, Git, GitHub, Node.js test runner
-- **Full-stack projects:** Node.js, Express.js, MongoDB
+## Selected project contributions
 
-## Selected projects
-
-- **MoneyGuard** — Built income, expense, and category tracking features with React and Redux. Worked on REST API integration and protected routes.
-- **Cinemania** — Led a team building a movie discovery app with the TMDb API. Developed mobile navigation and light/dark themes, coordinated pull requests, and resolved merge conflicts.
-- **Slim Moms** — Contributed to registration, login, and JWT-protected routes in a nutrition app using React, Redux, Node.js, and MongoDB. Served as Scrum Master.
-- **SmartStudent AI Portal** — An in-progress full-stack project exploring Redis caching and AI integration.
+- **MoneyGuard** — Built income and expense tracking features with React and Redux. Worked on REST API integration and protected routes.
+- **Cinemania** — Developed mobile navigation and light/dark themes for a movie discovery app. Led the team and coordinated pull requests and module integration.
+- **Slim Moms** — Contributed to registration, login, and JWT-protected routes. Served as Scrum Master.
 
 [LinkedIn](https://www.linkedin.com/in/cigdem-ergal)
