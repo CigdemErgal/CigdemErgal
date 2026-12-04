@@ -2,9 +2,9 @@
 
 **Frontend Developer | React · Next.js · TypeScript**
 
-I’ve been building web projects since 2025.
+I’ve been building web projects since 2025. I enjoy working on the details that make an interface easier to use, from guiding someone through a form to keeping their progress when they return.
 
-I’m pursuing a master’s in Information Technologies at Sakarya University. Through my coursework, I’ve practiced object-oriented design in Java, applied data structures to route management, and built dynamic pages with JSP and JavaScript. I’ve also used Apriori to find patterns in data and designed an ESP32-based reminder system.
+I’m pursuing a master’s in Information Technologies at Sakarya University, where I get to work on the logic behind the interface as well. A JSP project gave me hands-on practice with how form input moves from the browser to the server. In a Java project, I used a doubly linked list to update a courier’s route as stops were added or canceled.
 
 ## Frontend work
 
